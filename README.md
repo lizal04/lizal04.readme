@@ -1,7 +1,6 @@
 Data Science Student | Exploring AI, Machine Learning & Backend Development |
 # Hi, I'm Lizal Adhikari. 👋
 
-I'm a **Data Science student** passionate about building intelligent systems and scalable backends.
 ---
 
 ## 🧠 About Me
