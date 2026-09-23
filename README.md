@@ -8,7 +8,7 @@ Data Science Student | Exploring AI, Machine Learning & Backend Development |
 - 🎓 Currently studying **Data Science**
 - 🔍 Exploring **Machine Learning, AI & Backend Development**
 - 🌱 currently diving deeper into **Deep Learning & API design**
-- 💼 Open to **internship opportunities**
+- 💼 Open to **internship and full time opportunities**
 - 📧 Reach me at: lizaladhikari4@gmail.com
 
 ---
